@@ -3,5 +3,6 @@
 ## Regarding custom routes
 
 > Q: I've changed the Loopback `restApiRoot` property to `/` and now my custom routes aren't working! 
+
 A: Ensure that your custom routes are initializing before `loopback.rest` (which initializes by default in a boot script). Loopback will throw back a 404 for invalid routes like `/api/InvalidModel`. It doesn’t allow for fallback to later routes.
 
