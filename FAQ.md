@@ -8,9 +8,9 @@ A: Ensure that your custom routes are initializing before `loopback.rest` (which
 
 # Misc
 
-> Q: How can I simulate an enum type?
+> Q: How can I create a property that behaves like an enum?
 
-A: Use the `validatesInclusionOf` validator. For example,
+A: Use a String property validated with `validatesInclusionOf`. For example,
 ```
    User.validatesInclusionOf('gender', {in: ['male', 'female']});
 ```
