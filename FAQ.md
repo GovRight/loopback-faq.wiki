@@ -6,3 +6,12 @@
 
 A: Ensure that your custom routes are initializing before `loopback.rest` (which initializes by default in a boot script). Loopback will throw back a 404 for invalid routes like `/api/InvalidModel`. It doesn’t allow for fallback to later routes.
 
+# Misc
+
+> Q: How can I simulate an enum type?
+
+A: Use the `validatesInclusionOf` validator. For example,
+```
+   User.validatesInclusionOf('gender', {in: ['male', 'female']});
+```
+[Docs: Validating Model Data](https://docs.strongloop.com/display/LB/Validating+model+data)
