@@ -8,6 +8,10 @@ A: Ensure that your custom routes are initializing before `loopback.rest` (which
 
 # Misc
 
+> Q. My model.js file has become large and unwieldy. How can I split it into separate files?
+
+A: See the following gist: https://gist.github.com/doublemarked/7658a16d0f8f6420df8e
+
 > Q: How can I create a property that behaves like an enum?
 
 A: Use a String property validated with `validatesInclusionOf`. For example,
